@@ -1,5 +1,7 @@
 # NYC Airbnb Room Type Predictor 🏙️
 
+![App Screenshot](screenshot.png)
+
 Welcome to the **NYC Airbnb Room Type Predictor** project! This web application uses machine learning to predict the type of Airbnb listing (Entire home/apt, Private room, or Shared room) in New York City based on various listing characteristics.
 
 ## 🚀 Features
